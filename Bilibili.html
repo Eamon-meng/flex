@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        .main {
+            overflow: auto;
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .top {
+            flex: 0 0 155px;
+
+            background: aqua;
+
+            .title {
+                height: 64px;
+                background-color: goldenrod;
+                padding-left: 24px;
+                padding-right: 24px;
+            }
+        }
+
+        .middle {
+            flex: 0 0 100px;
+            display: flex;
+            flex-direction: row;
+            justify-items: center;
+            align-items: stretch;
+            background: cadetblue;
+
+            .left {
+                display: flex;
+                padding-left: 60px;
+                height: 66px;
+
+                .a {
+                    background-color: burlywood;
+                    flex: 0 0 40px;
+                    margin-right: 16px;
+                }
+
+                .b {
+                    background-color: burlywood;
+                    flex: 0 0 40px;
+                    margin-right: 16px;
+                }
+
+            }
+
+            .channel {
+                display: flex;
+                padding-right: 60px;
+                height: 66px;
+
+                .left {
+                    background-color: aquamarine;
+                    flex: 0 0 auto;
+                    padding: 0 20px 0 0;
+                    border-right: 1px solid gray;
+
+                    .fanju {
+                        flex: 0 0 calc(100 / 9)
+                    }
+                }
+
+                .right {
+                    flex: 0 0 230px;
+                    background-color: burlywood;
+                }
+            }
+
+        }
+
+        .content {
+            flex: 1 1 auto;
+
+            background-color: aquamarine;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding-left: 60px;
+            padding-right: 60px;
+
+            .div {
+                flex: 0 0 calc((100% - 60px) / 4);
+                height: 100px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="top">
+            <div class="title">title</div>
+        </div>
+        <div class="middle">
+            <div class="left">
+                <div class="a">a链接</div>
+                <div class="b">a链接</div>
+            </div>
+            <div class="channel">
+                <div class="left">
+                    <div class="fanju">番剧</div>
+                    <div class="fanju">番剧</div>
+                    <div class="fanju">番剧</div>
+                    <div class="fanju">番剧</div>
+                    <div class="fanju">番剧</div>
+                    <div class="fanju">番剧</div>
+                    <div class="fanju">番剧</div>
+                    <div class="fanju">番剧</div>
+                    <div class="fanju">番剧</div>
+                    <div class="fanju">番剧</div>
+                    <div class="fanju">番剧</div>
+                    <div class="fanju">番剧</div>
+                    <div class="fanju">番剧</div>
+                    <div class="fanju">番剧</div>
+                    <div class="fanju">番剧</div>
+                    <div class="fanju">番剧</div>
+                    <div class="fanju">番剧</div>
+                    <div class="fanju">番剧</div>
+                    <div class="fanju">更多</div>
+                </div>
+                <div class="right">专栏</div>
+            </div>
+        </div>
+        <div class="content">
+            <div class="div">div1</div>
+            <div class="div">DIV2</div>
+            <div class="div">DIV3</div>
+            <div class="div">DIV4</div>
+            <div class="div">div1</div>
+            <div class="div">DIV2</div>
+            <div class="div">DIV3</div>
+            <div class="div">DIV4</div>
+            <div class="div">div1</div>
+            <div class="div">DIV2</div>
+            <div class="div">DIV3</div>
+            <div class="div">DIV4</div>
+            <div class="div">div1</div>
+            <div class="div">DIV2</div>
+            <div class="div">DIV3</div>
+            <div class="div">DIV4</div>
+            <div class="div">div1</div>
+            <div class="div">DIV2</div>
+            <div class="div">DIV3</div>
+            <div class="div">DIV4</div>
+            <div class="div">div1</div>
+            <div class="div">DIV2</div>
+            <div class="div">DIV3</div>
+            <div class="div">DIV4</div>
+            <div class="div">div1</div>
+            <div class="div">DIV2</div>
+            <div class="div">DIV3</div>
+            <div class="div">DIV4</div>
+            <div class="div">div1</div>
+            <div class="div">DIV2</div>
+            <div class="div">DIV3</div>
+            <div class="div">DIV4</div>
+        </div>
+    </div>
+</body>
+
+</html>

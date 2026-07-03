@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        .root {
+            width: 100vm;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .title {
+            background-color: aqua;
+            flex: 0 0 64px;
+        }
+
+        .middle {
+            background-color: aquamarine;
+            flex: 0 0 32px;
+        }
+
+        .content {
+            background-color: cyan;
+            flex: auto;
+            display: flex;
+            flex-direction: row;
+        }
+
+        .left {
+            background-color: chocolate;
+            flex-grow: 0;
+            flex-shrink: 0;
+            flex-basis: 284px;
+
+            .fixed {
+                display: flex;
+                flex-direction: column;
+
+                .fixed1 {
+                    height: 60px;
+                    background-color: darksalmon;
+                }
+
+                .fixed2 {
+                    height: 60px;
+                    background-color: coral;
+                }
+            }
+
+        }
+
+        .centre {
+            background-color: chartreuse;
+            flex: auto;
+        }
+
+        .right {
+            background-color: cornflowerblue;
+            flex: 0 0 224px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="root">
+        <div class="title">title</div>
+        <div class="middle">middle</div>
+        <div class="content">
+            <div class="left">
+                <div class="fixed">
+                    <div class="fixed1">固定1</div>
+                    <div class="fixed2">固定2</div>
+                </div>
+                <div class="surplus">剩余滚轮的内容</div>
+            </div>
+            <div class="centre">centre</div>
+            <div class="right">right</div>
+        </div>
+    </div>
+</body>
+
+</html>
